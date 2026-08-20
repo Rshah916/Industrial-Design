@@ -1407,15 +1407,15 @@ em {
   align-items: center;
   justify-content: center;
   width: 100%;
-  height: 560px;
+  height: 480px;
   margin-top: 10px;
 }
 
 .aeiou-full-page-img {
   width: 100%;
-  max-width: 1120px;
+  max-width: 1080px;
   height: 100%;
-  max-height: 560px;
+  max-height: 480px;
   object-fit: contain;
   filter: drop-shadow(0 10px 24px rgba(0,0,0,0.06));
   transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
