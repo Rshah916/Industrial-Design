@@ -879,67 +879,83 @@
     <section class="slide slide--priority-matrix" data-slide="19">
       <div>
         <span class="mono section-label">13 — FEATURE PRIORITY MATRIX</span>
-        <h2 class="serif-title-md">Feature Priority Matrix — <em>Impact vs. Effort Analysis</em></h2>
+        <h2 class="serif-title-md">Feature Priority Matrix — <em>Redesign Action Roadmap</em></h2>
       </div>
-      <div class="matrix-2x2-wrapper">
-        <div class="y-axis-label mono small">IMPACT (HIGH ↑ / LOW ↓)</div>
-        <div class="matrix-2x2">
-          <!-- Q1: Quick Wins -->
-          <div class="matrix-quadrant quadrant--q1">
-            <div class="quadrant-header">
-              <h3>Quick Wins (P0)</h3>
-              <span class="mono small accent-green">HIGH IMPACT · LOW EFFORT</span>
-            </div>
-            <ul class="quadrant-features">
-              <li><span class="feature-check">✓</span> Student photo cards for visual roll-call identification</li>
-              <li><span class="feature-check">✓</span> Explicit 1-tap Present / Absent / Exempted segmented buttons</li>
-              <li><span class="feature-check">✓</span> Instant toast feedback with verified save timestamps</li>
-              <li><span class="feature-check">✓</span> Fix broken notification bell to show active message popover</li>
-              <li><span class="feature-check">✓</span> Expand click hitboxes from icon-only to full table rows</li>
-            </ul>
-          </div>
 
-          <!-- Q2: Strategic Core -->
-          <div class="matrix-quadrant quadrant--q2">
-            <div class="quadrant-header">
-              <h3>Strategic Core (P1)</h3>
-              <span class="mono small accent-blue">HIGH IMPACT · HIGH EFFORT</span>
-            </div>
-            <ul class="quadrant-features">
-              <li><span class="feature-check">✓</span> Redesigned "Today's Agenda" timetable &amp; pending task hub</li>
-              <li><span class="feature-check">✓</span> Integrated Assignment Submissions &amp; batch grading viewer</li>
-              <li><span class="feature-check">✓</span> 24-hour self-service attendance correction grace window</li>
-              <li><span class="feature-check">✓</span> Real-time attendance percentage analytics &amp; student alerts</li>
-            </ul>
-          </div>
+      <div class="priority-table-container">
+        <table class="priority-table">
+          <thead>
+            <tr>
+              <th style="width: 150px;">Priority Tier</th>
+              <th style="width: 170px;">Module Area</th>
+              <th style="width: 320px;">Feature &amp; Redesign Action</th>
+              <th>Target User Need &amp; Value</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- P0 Critical -->
+            <tr>
+              <td><span class="req-badge req-badge--p0">P0 · CRITICAL</span></td>
+              <td><strong>Attendance Module</strong></td>
+              <td><strong>Visual Student Photo Cards &amp; 1-Tap Buttons</strong><br><span class="mono small">Photo + Name + PRN with explicit [Present] [Absent] [Exempt] pills</span></td>
+              <td>Eliminates PRN mistagging and removes hidden double-click confusion.</td>
+            </tr>
+            <tr>
+              <td><span class="req-badge req-badge--p0">P0 · CRITICAL</span></td>
+              <td><strong>System Feedback</strong></td>
+              <td><strong>Clear Save Confirmation Messages</strong><br><span class="mono small">Floating save toast with time, date, and record count receipt</span></td>
+              <td>Gives faculty 100% confidence that data was saved; stops repeated edits.</td>
+            </tr>
+            <tr>
+              <td><span class="req-badge req-badge--p0">P0 · CRITICAL</span></td>
+              <td><strong>Navigation &amp; Menu</strong></td>
+              <td><strong>Full-Height Responsive Side Menu</strong><br><span class="mono small">Fix layout breaks, expand hitboxes from icon-only to full rows</span></td>
+              <td>Provides 1-click access to daily priorities without menu clutter.</td>
+            </tr>
 
-          <!-- Q3: Fill-ins -->
-          <div class="matrix-quadrant quadrant--q3">
-            <div class="quadrant-header">
-              <h3>Fill-ins &amp; Polish (P2)</h3>
-              <span class="mono small accent-orange">LOW IMPACT · LOW EFFORT</span>
-            </div>
-            <ul class="quadrant-features">
-              <li><span class="feature-check">✓</span> Self-service faculty profile editing without deep navigation</li>
-              <li><span class="feature-check">✓</span> Keyboard navigation shortcuts for rapid roll-call (P/A keys)</li>
-              <li><span class="feature-check">✓</span> Visual theme toggle (Light / High Contrast Mode)</li>
-            </ul>
-          </div>
+            <!-- P1 High -->
+            <tr>
+              <td><span class="req-badge req-badge--p1">P1 · HIGH</span></td>
+              <td><strong>Assignments Module</strong></td>
+              <td><strong>Submissions Review Hub on Cards</strong><br><span class="mono small">Prominent "Review Submissions (48/60)" button + clear Draft/Publish CTAs</span></td>
+              <td>Prevents unreviewed student submissions and clarifies draft saving.</td>
+            </tr>
+            <tr>
+              <td><span class="req-badge req-badge--p1">P1 · HIGH</span></td>
+              <td><strong>Dashboard</strong></td>
+              <td><strong>"Today's Schedule &amp; Tasks" Hub</strong><br><span class="mono small">Replaces old semester stats with active day's lectures and pending tasks</span></td>
+              <td>Surfaces immediate daily priorities the moment faculty logs in.</td>
+            </tr>
+            <tr>
+              <td><span class="req-badge req-badge--p1">P1 · HIGH</span></td>
+              <td><strong>Attendance Module</strong></td>
+              <td><strong>24-Hour Self-Service Correction Window</strong><br><span class="mono small">Allows faculty to adjust roll-calls self-service with audit logs</span></td>
+              <td>Dramatically reduces IT support tickets for attendance edits.</td>
+            </tr>
 
-          <!-- Q4: Deprioritized -->
-          <div class="matrix-quadrant quadrant--q4">
-            <div class="quadrant-header">
-              <h3>Deprioritized / Out of Scope</h3>
-              <span class="mono small accent-red">LOW IMPACT · HIGH EFFORT</span>
-            </div>
-            <ul class="quadrant-features">
-              <li><span class="feature-check">✕</span> Custom built-in video conferencing tool (use Zoom/Teams)</li>
-              <li><span class="feature-check">✕</span> AI automatic syllabus lesson generator</li>
-              <li><span class="feature-check">✕</span> Social networking feed for student campus updates</li>
-            </ul>
-          </div>
-        </div>
-        <div class="x-axis-label mono small">EFFORT (LOW ← / HIGH →)</div>
+            <!-- P2 Medium -->
+            <tr>
+              <td><span class="req-badge req-badge--p2">P2 · MEDIUM</span></td>
+              <td><strong>User Profile</strong></td>
+              <td><strong>Direct Profile Info Editing</strong><br><span class="mono small">Allow direct editing of contact details without deep navigation</span></td>
+              <td>Fixes fake "edit" labels and broken profile update forms.</td>
+            </tr>
+            <tr>
+              <td><span class="req-badge req-badge--p2">P2 · MEDIUM</span></td>
+              <td><strong>System Polish</strong></td>
+              <td><strong>Notification Bell Real-Time Popover</strong><br><span class="mono small">Replace phantom notification dot with working active message list</span></td>
+              <td>Restores user trust in portal notifications and alerts.</td>
+            </tr>
+
+            <!-- P3 Low / Out of Scope -->
+            <tr>
+              <td><span class="req-badge req-badge--p3" style="background:#FEE2E2; color:#991B1B;">P3 · OUT OF SCOPE</span></td>
+              <td><strong>External Integrations</strong></td>
+              <td><strong>Built-in Video Conferencing &amp; Social Feeds</strong><br><span class="mono small">Custom video calling tools and campus social media feeds</span></td>
+              <td>Deprioritized — faculty already use Zoom/Teams; adds zero core ERP value.</td>
+            </tr>
+          </tbody>
+        </table>
       </div>
     </section>
 
