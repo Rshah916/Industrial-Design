@@ -1,0 +1,1274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ERP Usability Evaluation — Rishi Shah</title>
+  <meta name="description" content="ERP Usability Evaluation & Contextual Inquiry: Understanding the Faculty Experience at MIT-WPU">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,800;1,400;1,700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ====== HEADER BAR ====== -->
+  <header class="top-bar">
+    <span class="top-bar__left">DESIGN FOR INDUSTRIAL EXPERIENCES · UXD30040</span>
+    <span class="top-bar__right">DOD | SOD | MITWPU, PUNE</span>
+  </header>
+
+  <!-- ====== SLIDES CONTAINER ====== -->
+  <div class="slides-wrapper">
+
+    <!-- ─── SLIDE 01 — Cover ─── -->
+    <section class="slide slide--cover" data-slide="1">
+      <div class="cover__left">
+        <div class="cover__watermark">A1</div>
+        <p class="cover__subtitle mono">Discover — User Research &amp; Contextual Inquiry</p>
+      </div>
+      <div class="cover__divider"></div>
+      <div class="cover__right">
+        <h1 class="cover__title">MIT-WPU ERP<br><em>Faculty Portal</em></h1>
+        <div class="cover__separator"></div>
+        <p class="cover__desc">A contextual inquiry into how faculty navigate the university ERP — uncovering workflow failures, interaction breakdowns, and unmet daily needs.</p>
+        <div class="cover__meta">
+          <span class="cover__meta-line"></span>
+          <span class="mono">BDES UX · SEMESTER 5 · 2026-27 · RISHI SHAH</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── SLIDE 02 — Table of Contents ─── -->
+    <section class="slide slide--toc" data-slide="2">
+      <div class="toc__left">
+        <span class="mono toc__label">OVERVIEW</span>
+        <h2 class="toc__title">What<br>We<br><em>Cover</em></h2>
+        <div class="toc__meta">
+          <span class="mono">ASSIGNMENT 1</span>
+          <p>Discover — User Research &amp; Contextual Inquiry</p>
+          <span class="mono small">UXD30040 · BDes UX · Sem 5</span>
+        </div>
+      </div>
+      <div class="toc__right">
+        <div class="toc__item"><span class="toc__num mono">01</span><div><h3>Research Plan</h3><p class="mono small">Domain, objectives &amp; methodology</p></div></div>
+        <div class="toc__item"><span class="toc__num mono">02</span><div><h3>Interview Guide</h3><p class="mono small">Questions used in contextual inquiry</p></div></div>
+        <div class="toc__item"><span class="toc__num mono">03</span><div><h3>User &amp; Stakeholder Profiles</h3><p class="mono small">Faculty persona synthesis</p></div></div>
+        <div class="toc__item"><span class="toc__num mono">04</span><div><h3>Video / Audio / Photographic Documentation</h3><p class="mono small">Evidence from field session</p></div></div>
+        <div class="toc__item"><span class="toc__num mono">05</span><div><h3>Workflow Maps</h3><p class="mono small">Attendance &amp; assignment flows</p></div></div>
+        <div class="toc__item"><span class="toc__num mono">06</span><div><h3>Research Insights Report</h3><p class="mono small">Findings, themes &amp; clusters</p></div></div>
+        <div class="toc__item"><span class="toc__num mono">07</span><div><h3>Priorities &amp; Next Steps</h3><p class="mono small">Redesign requirements</p></div></div>
+      </div>
+    </section>
+
+    <!-- ─── SLIDE 03 — Research Plan ─── -->
+    <section class="slide slide--research" data-slide="3">
+      <div class="research__col research__col--context">
+        <span class="mono section-label">01 — RESEARCH PLAN</span>
+        <h2 class="serif-title"><em>Academic B2B Software</em></h2>
+        <div class="title-underline"></div>
+        <p>MIT-WPU ERP Faculty Portal — used daily by teaching staff for:</p>
+        <ul>
+          <li>Attendance marking</li>
+          <li>Marks entry</li>
+          <li>Assignment management</li>
+          <li>Timetable access</li>
+          <li>Student communication</li>
+        </ul>
+        <div class="context-box">
+          <span class="mono small">CONTEXT</span>
+          <p>ERP exists primarily as a formality — faculty treat it as an unavoidable bureaucratic layer, not a productivity tool.</p>
+        </div>
+      </div>
+      <div class="research__col research__col--objective">
+        <span class="mono section-label">OBJECTIVE</span>
+        <h2 class="serif-title-md">Surface the gap between what faculty need and what the portal provides</h2>
+        <p>Uncover workflow failures and unmet needs through direct observation and contextual interviewing — in real conditions, not a lab.</p>
+        <div class="objective-separator"></div>
+        <span class="mono section-label">PARTICIPANTS</span>
+        <div class="participant-card participant-card--primary">
+          <span class="mono small accent-green">PRIMARY</span>
+          <p>Assistant Professor, ~6 yrs, Computer Engineering, MIT-WPU</p>
+        </div>
+        <div class="participant-card participant-card--secondary">
+          <span class="mono small accent-muted">SECONDARY</span>
+          <p>Students — observed navigating assignment submission and timetable</p>
+        </div>
+        <span class="mono section-label">DURATION</span>
+        <p>~45 minutes · single session · faculty cabin</p>
+      </div>
+      <div class="research__col research__col--method">
+        <span class="mono section-label">METHOD — 4 STEPS</span>
+        <div class="method-step">
+          <span class="mono step-num">01</span>
+          <h3>Observe</h3>
+          <p>Shadow faculty during live ERP tasks — attendance, marks, assignments — without intervening.</p>
+        </div>
+        <div class="method-separator"></div>
+        <div class="method-step">
+          <span class="mono step-num">02</span>
+          <h3>Interview</h3>
+          <p>Semi-structured questions across 6 themes: workflow, attendance, assignments, trust, alerts, and unmet needs.</p>
+        </div>
+        <div class="method-separator"></div>
+        <div class="method-step">
+          <span class="mono step-num">03</span>
+          <h3>Usability Session</h3>
+          <p>Walkthrough with faculty and student together — capturing live errors and verbal reactions in real time.</p>
+        </div>
+        <div class="method-separator"></div>
+        <div class="method-step">
+          <span class="mono step-num">04</span>
+          <h3>Synthesis</h3>
+          <p>Affinity clustering of 45+ observations into 6 insight themes and 8 redesign requirements.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── SLIDE 04 — Interview Guide ─── -->
+    <section class="slide slide--interview" data-slide="4">
+      <span class="mono section-label">02 — INTERVIEW GUIDE</span>
+      <div class="interview-gradient-line"></div>
+      <h2 class="serif-title-md">Contextual inquiry questions — <em>semi-structured, interface-focused</em></h2>
+      <div class="interview-list">
+        <div class="interview-item"><span class="mono tag tag--dark">WORKFLOW</span><p>Walk me through your typical day using the ERP — what do you open first?</p></div>
+        <div class="interview-item"><span class="mono tag tag--dark">WORKFLOW</span><p>Which task takes the longest? Are there steps you repeat because they fail?</p></div>
+        <div class="interview-item"><span class="mono tag tag--green">ATTENDANCE</span><p>How do you identify students when marking attendance? What happens when you're unsure?</p></div>
+        <div class="interview-item"><span class="mono tag tag--green">ATTENDANCE</span><p>Do you know how to see a student's full semester attendance from this screen?</p></div>
+        <div class="interview-item"><span class="mono tag tag--purple">ASSIGNMENT</span><p>What does the 'hold' option do on an assignment? How did you figure it out?</p></div>
+        <div class="interview-item"><span class="mono tag tag--purple">ASSIGNMENT</span><p>How do you know when a student has submitted their assignment?</p></div>
+        <div class="interview-item"><span class="mono tag tag--red">TRUST</span><p>How do you know when something has saved successfully in the portal?</p></div>
+        <div class="interview-item"><span class="mono tag tag--red">TRUST</span><p>Have you ever marked attendance or grades incorrectly because of the interface?</p></div>
+        <div class="interview-item"><span class="mono tag tag--orange">ALERTS</span><p>What do you expect to see when you click the notification bell? What actually happens?</p></div>
+        <div class="interview-item"><span class="mono tag tag--blue">NEED</span><p>If you could change one thing about the portal, what would it be?</p></div>
+      </div>
+      <div class="interview-legend">
+        <span class="legend-item"><span class="legend-dot dot--dark"></span>Workflow</span>
+        <span class="legend-item"><span class="legend-dot dot--green"></span>Attendance</span>
+        <span class="legend-item"><span class="legend-dot dot--purple"></span>Assignment</span>
+        <span class="legend-item"><span class="legend-dot dot--red"></span>Trust</span>
+        <span class="legend-item"><span class="legend-dot dot--orange"></span>Alerts</span>
+        <span class="legend-item"><span class="legend-dot dot--blue"></span>Need</span>
+      </div>
+    </section>
+
+    <!-- ─── SLIDE 05 — User Profile ─── -->
+    <section class="slide slide--profile" data-slide="5">
+      <div class="profile__left">
+        <span class="mono section-label light">03 — USER PROFILE</span>
+        <div class="profile__avatar">AT</div>
+        <h2 class="profile__name">Prof. Ashish<br>Singh Tomar</h2>
+        <p class="mono small light">Assistant Professor</p>
+        <p class="mono small light">School of Design (SOD)</p>
+        <p class="mono small light">MIT-WPU Pune</p>
+      </div>
+      <div class="profile__center">
+        <div class="profile__goals">
+          <span class="mono section-label accent-green">GOALS</span>
+          <ul>
+            <li>Mark attendance quickly &amp; accurately</li>
+            <li>Enter marks with confidence</li>
+            <li>Manage assignments end-to-end</li>
+            <li>See today's timetable immediately</li>
+          </ul>
+        </div>
+        <div class="profile__frustrations">
+          <span class="mono section-label accent-red">FRUSTRATIONS</span>
+          <ul>
+            <li>Icons click — the row around them doesn't</li>
+            <li>Alert bell shows a dot, opens nothing</li>
+            <li>No confirmation after saving attendance</li>
+            <li>Can't edit profile despite "edit" label</li>
+            <li>Dashboard shows last semester data</li>
+          </ul>
+        </div>
+      </div>
+      <div class="profile__right">
+        <span class="mono section-label light">CORE NEED</span>
+        <h2 class="profile__core-need">Clarity.<br>Trust.<br>Consistency.</h2>
+        <p class="profile__core-desc">Not new features. Just a portal that does exactly what it looks like it does — every single time.</p>
+      </div>
+    </section>
+
+    <!-- ─── SLIDE 06 — User Journey Map ─── -->
+    <section class="slide slide--journey" data-slide="6">
+      <span class="mono section-label">03 — USER JOURNEY MAP</span>
+      <h2 class="serif-title-md">Faculty ERP journey — <em>8 key stages</em></h2>
+      <div class="journey-stages">
+        <div class="journey-stage">
+          <div class="journey-stage__header">
+            <span class="journey-stage__num mono">01</span>
+            <h3>Log-in</h3>
+          </div>
+          <p>Opens browser, navigates to ERP portal, enters credentials</p>
+          <div class="journey-emotion journey-emotion--neutral">😐</div>
+        </div>
+        <div class="journey-stage">
+          <div class="journey-stage__header">
+            <span class="journey-stage__num mono">02</span>
+            <h3>Dashboard</h3>
+          </div>
+          <p>Lands on dashboard showing last semester's data — irrelevant</p>
+          <div class="journey-emotion journey-emotion--frustrated">😤</div>
+        </div>
+        <div class="journey-stage">
+          <div class="journey-stage__header">
+            <span class="journey-stage__num mono">03</span>
+            <h3>Check Schedule</h3>
+          </div>
+          <p>Navigates to timetable — today's view not available</p>
+          <div class="journey-emotion journey-emotion--frustrated">😤</div>
+        </div>
+        <div class="journey-stage">
+          <div class="journey-stage__header">
+            <span class="journey-stage__num mono">04</span>
+            <h3>Mark Attendance</h3>
+          </div>
+          <p>Opens attendance module, struggles with click logic</p>
+          <div class="journey-emotion journey-emotion--angry">😡</div>
+        </div>
+        <div class="journey-stage">
+          <div class="journey-stage__header">
+            <span class="journey-stage__num mono">05</span>
+            <h3>Verify Attendance</h3>
+          </div>
+          <p>No confirmation shown — reopens to check if saved</p>
+          <div class="journey-emotion journey-emotion--angry">😡</div>
+        </div>
+        <div class="journey-stage">
+          <div class="journey-stage__header">
+            <span class="journey-stage__num mono">06</span>
+            <h3>Create Assignment</h3>
+          </div>
+          <p>Form has inconsistent fonts, unclear labels</p>
+          <div class="journey-emotion journey-emotion--frustrated">😤</div>
+        </div>
+        <div class="journey-stage">
+          <div class="journey-stage__header">
+            <span class="journey-stage__num mono">07</span>
+            <h3>Alert Check</h3>
+          </div>
+          <p>Clicks bell icon — shows dot but opens nothing</p>
+          <div class="journey-emotion journey-emotion--angry">😡</div>
+        </div>
+        <div class="journey-stage">
+          <div class="journey-stage__header">
+            <span class="journey-stage__num mono">08</span>
+            <h3>Edit Profile</h3>
+          </div>
+          <p>Tries to update details — fields look editable but aren't</p>
+          <div class="journey-emotion journey-emotion--frustrated">😤</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── SLIDE 07 — Documentation ─── -->
+    <section class="slide slide--docs" data-slide="7">
+      <span class="mono section-label">04 — VIDEO / AUDIO / PHOTOGRAPHIC DOCUMENTATION</span>
+      <h2 class="serif-title-md">Evidence collected during <em>contextual inquiry session</em></h2>
+      <div class="docs__video-card">
+        <div class="docs__video-icon">🎬</div>
+        <div class="docs__video-info">
+          <h3>Interview Video</h3>
+          <p>Screen + audio recording of the full contextual inquiry session — faculty navigating ERP live, thinking aloud, and reacting to interface failures in real time.</p>
+        </div>
+        <a href="#" class="docs__video-btn">View Recording →</a>
+      </div>
+      <div class="docs__grid">
+        <div class="docs__card">
+          <div class="docs__card-icon">🎙️</div>
+          <h3>Audio Recording</h3>
+          <p>ERP Usability Evaluation Session — full session transcript captured via AI transcription tool. Covers attendance, dashboard, assignments, alerts, profile, and navigation.</p>
+        </div>
+        <div class="docs__card">
+          <div class="docs__card-icon">📋</div>
+          <h3>Usability Session Transcript</h3>
+          <p>Interview Transcript 1: 45 annotated observations across 8 sections — action items, attendance, dashboard, assignment creation, alerts, profile, navigation &amp; UI.</p>
+        </div>
+        <div class="docs__card">
+          <div class="docs__card-icon">📷</div>
+          <h3>Photographic / Screen Evidence</h3>
+          <p>Screenshots of live ERP interface captured during session — attendance list view, assignment creation form, notification bell, dashboard state, and navigation labels.</p>
+        </div>
+        <div class="docs__card">
+          <div class="docs__card-icon">📄</div>
+          <h3>Notion Documentation</h3>
+          <p>Research organised in Notion workspace: Interview Questions, Transcript 1, User &amp; Stakeholder Profiles — all linked within the Design for Industry project.</p>
+        </div>
+      </div>
+      <p class="mono small docs__footer">All recordings conducted with participant permission · AI transcription via Notion AI · Screenshots captured for UI evidence</p>
+    </section>
+
+    <!-- ─── SLIDE 08 — Workflow: Attendance ─── -->
+    <section class="slide slide--workflow" data-slide="8">
+      <span class="mono section-label">05 — WORKFLOW MAP: ATTENDANCE MARKING</span>
+      <div class="workflow__split">
+        <div class="workflow__left">
+          <h2 class="serif-title-sm">Current flow — <em>as observed</em></h2>
+          <div class="wf-item wf-item--ok"><span class="wf-icon wf-icon--check">✅</span><p>Open Attendance module from menu</p></div>
+          <div class="wf-item wf-item--bad"><span class="wf-icon wf-icon--cross">❌</span><p>See student list — Name + PRN only, no photo</p></div>
+          <div class="wf-item wf-item--bad sub"><span class="wf-icon wf-icon--cross">❌</span><p>Hard to identify students by PRN alone (other universities show photos)</p></div>
+          <div class="wf-item wf-item--bad"><span class="wf-icon wf-icon--cross">❌</span><p>Single click = present; double-click changes status — logic undiscoverable</p></div>
+          <div class="wf-item wf-item--bad"><span class="wf-icon wf-icon--cross">❌</span><p>"Exempted" label — meaning unclear to faculty</p></div>
+          <div class="wf-item wf-item--bad"><span class="wf-icon wf-icon--cross">❌</span><p>Semester attendance per-student not visible here; desktop only</p></div>
+          <div class="wf-item wf-item--bad"><span class="wf-icon wf-icon--cross">❌</span><p>Risk: wrong marking, low confidence, repeated edits</p></div>
+        </div>
+        <div class="workflow__right">
+          <h2 class="serif-title-sm">Redesign requirements</h2>
+          <div class="redesign-box">
+            <div class="wf-item wf-item--fix"><span class="wf-icon wf-icon--fix">☑️</span><p>Photo + name + PRN displayed together per student</p></div>
+            <div class="wf-item wf-item--fix"><span class="wf-icon wf-icon--fix">☑️</span><p>Explicit buttons: Present / Absent / Exempted</p></div>
+            <div class="wf-item wf-item--fix"><span class="wf-icon wf-icon--fix">☑️</span><p>Larger, clearly bounded tap targets</p></div>
+            <div class="wf-item wf-item--fix"><span class="wf-icon wf-icon--fix">☑️</span><p>Semester-level attendance visible inline</p></div>
+          </div>
+          <div class="risk-box">
+            <span class="mono small accent-red">RISK IF UNCHANGED</span>
+            <p>Wrong attendance marks due to unclear interaction logic — high academic risk for students.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── SLIDE 09 — Workflow: Assignment ─── -->
+    <section class="slide slide--workflow" data-slide="9">
+      <span class="mono section-label">05 — WORKFLOW MAP: ASSIGNMENT CREATION</span>
+      <div class="workflow__split">
+        <div class="workflow__left">
+          <h2 class="serif-title-sm">Current flow — <em>as observed</em></h2>
+          <div class="wf-item wf-item--ok"><span class="wf-icon wf-icon--check">✅</span><p>Navigate to Assignments section</p></div>
+          <div class="wf-item wf-item--bad"><span class="wf-icon wf-icon--cross">❌</span><p>Inconsistent font sizes across form — no clear rationale</p></div>
+          <div class="wf-item wf-item--bad"><span class="wf-icon wf-icon--cross">❌</span><p>No input suggestions when typing in fields</p></div>
+          <div class="wf-item wf-item--bad"><span class="wf-icon wf-icon--cross">❌</span><p>"Soft copy" vs "hard copy" — submission labels unclear</p></div>
+          <div class="wf-item wf-item--bad"><span class="wf-icon wf-icon--cross">❌</span><p>Only icon clickable — surrounding row box is not</p></div>
+          <div class="wf-item wf-item--bad"><span class="wf-icon wf-icon--cross">❌</span><p>"Hold" feature: 6-yr veteran unsure if it extends or deletes</p></div>
+          <div class="wf-item wf-item--bad"><span class="wf-icon wf-icon--cross">❌</span><p>Icons for publish date, extend date — unclear &amp; inconsistent</p></div>
+          <div class="wf-item wf-item--bad"><span class="wf-icon wf-icon--cross">❌</span><p>Faculty unaware that viewing submissions was even possible</p></div>
+          <div class="wf-item wf-item--bad"><span class="wf-icon wf-icon--cross">❌</span><p>Half of students wouldn't know how to navigate submission flow</p></div>
+        </div>
+        <div class="workflow__right">
+          <h2 class="serif-title-sm">Redesign requirements</h2>
+          <div class="redesign-box">
+            <div class="wf-item wf-item--fix"><span class="wf-icon wf-icon--fix">☑️</span><p>Consistent typography + input suggestions throughout</p></div>
+            <div class="wf-item wf-item--fix"><span class="wf-icon wf-icon--fix">☑️</span><p>Full-field click areas — not icon-only rows</p></div>
+            <div class="wf-item wf-item--fix"><span class="wf-icon wf-icon--fix">☑️</span><p>"Hold" labelled and explained inline with purpose</p></div>
+            <div class="wf-item wf-item--fix"><span class="wf-icon wf-icon--fix">☑️</span><p>Publish / extend date icons replaced with text labels</p></div>
+            <div class="wf-item wf-item--fix"><span class="wf-icon wf-icon--fix">☑️</span><p>"View Submissions" surfaced directly on assignment card</p></div>
+          </div>
+          <div class="risk-box">
+            <span class="mono small accent-red">RISK IF UNCHANGED</span>
+            <p>Faculty miss submitted work entirely; half of students cannot complete the flow without help.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── SLIDE 10 — Research Insights ─── -->
+    <section class="slide slide--insights" data-slide="10">
+      <span class="mono section-label">06 — RESEARCH INSIGHTS</span>
+      <h2 class="serif-title-md">Six critical findings — <em>from transcript synthesis</em></h2>
+      <div class="insights-grid">
+        <div class="insight-card">
+          <span class="mono small">FINDING 01</span>
+          <h3>Broken interaction model</h3>
+          <p>Click once = present. Click twice = something else. The logic is never shown anywhere — faculty discover it only by accident, if at all.</p>
+        </div>
+        <div class="insight-card">
+          <span class="mono small">FINDING 02</span>
+          <h3>Everything important is hidden</h3>
+          <p>View Submissions, semester attendance, key actions — all buried. Faculty depend on the helpdesk to discover features that should be front-and-centre.</p>
+        </div>
+        <div class="insight-card insight-card--dark">
+          <span class="mono small">FINDING 03</span>
+          <h3>The system lies about its state</h3>
+          <p>Alert bell always shows a red dot but opens nothing. Saving gives no confirmation. Faculty re-enter data or call IT — unsure if anything actually worked.</p>
+        </div>
+        <div class="insight-card">
+          <span class="mono small">FINDING 04</span>
+          <h3>Dashboard that helps nobody</h3>
+          <p>Opens like a loading screen. Surfaces last semester's results. What faculty actually need — today's timetable, pending tasks, back-subject list — is nowhere.</p>
+        </div>
+        <div class="insight-card">
+          <span class="mono small">FINDING 05</span>
+          <h3>UI that pretends to work</h3>
+          <p>Fields look editable but can't be edited. Theme customisation only changes button colours. Slow animations when navigating back. Sidebar never fills the screen.</p>
+        </div>
+        <div class="insight-card">
+          <span class="mono small">FINDING 06</span>
+          <h3>Profile &amp; security gaps</h3>
+          <p>Personal details can't be changed from the profile screen. The save action for contact updates silently fails. Knowing a user's email exposes all their contacts.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── SLIDE 11 — Theme Cluster ─── -->
+    <section class="slide slide--cluster" data-slide="11">
+      <span class="mono section-label">06 — THEME CLUSTER DIAGRAM</span>
+      <h2 class="serif-title-md">How the problems connect</h2>
+      <div class="cluster-diagram">
+        <div class="cluster-node cluster-node--root">
+          <span class="mono small">ROOT THEME</span>
+          <h3>Trust &amp; System Feedback</h3>
+          <p class="mono small">Save doesn't feel real · Alerts show nothing</p>
+        </div>
+        <div class="cluster-connector"></div>
+        <div class="cluster-node cluster-node--central">
+          <span class="mono small">CENTRAL PROBLEM</span>
+          <h3>Faculty Portal Experience</h3>
+          <p class="mono small">Speed · Clarity · Low error · Discoverability</p>
+        </div>
+        <div class="cluster-connector"></div>
+        <div class="cluster-branches">
+          <div class="cluster-branch">
+            <div class="cluster-branch-connector"></div>
+            <h4>Interaction Consistency</h4>
+            <p class="mono small">Click targets · double-click logic · icon-only rows</p>
+          </div>
+          <div class="cluster-branch">
+            <div class="cluster-branch-connector"></div>
+            <h4>Findability &amp; IA</h4>
+            <p class="mono small">Features buried · unclear labels · no search</p>
+          </div>
+          <div class="cluster-branch">
+            <div class="cluster-branch-connector"></div>
+            <h4>Alerts &amp; Feedback</h4>
+            <p class="mono small">Save has no confirmation · bell shows nothing</p>
+          </div>
+          <div class="cluster-branch">
+            <div class="cluster-branch-connector"></div>
+            <h4>Profile &amp; Navigation</h4>
+            <p class="mono small">Can't edit details · fake editables · slow UI</p>
+          </div>
+        </div>
+        <div class="cluster-connector"></div>
+        <div class="cluster-leaves">
+          <div class="cluster-leaf">
+            <h4>Core Workflows</h4>
+            <p class="mono small">Attendance · Marks · Assignments</p>
+          </div>
+          <div class="cluster-leaf">
+            <h4>Dashboard Relevance</h4>
+            <p class="mono small">"Today view" missing · old data shown</p>
+          </div>
+          <div class="cluster-leaf">
+            <h4>System Trust</h4>
+            <p class="mono small">Faculty re-enter data · call IT to verify</p>
+          </div>
+          <div class="cluster-leaf">
+            <h4>Security Gap</h4>
+            <p class="mono small">Email ID exposes all contacts in system</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── SLIDE 12 — Priorities ─── -->
+    <section class="slide slide--priorities" data-slide="12">
+      <div class="priorities__left">
+        <span class="mono section-label light">07 — PRIORITIES</span>
+        <h2 class="priorities__title">What<br>to<br>fix<br><em>first</em></h2>
+        <div class="priorities__legend">
+          <span class="legend-item"><span class="legend-dot dot--red-solid"></span>P0 — Critical</span>
+          <span class="legend-item"><span class="legend-dot dot--green-solid"></span>P1 — High</span>
+          <span class="legend-item"><span class="legend-dot dot--purple-solid"></span>P2 — Medium</span>
+        </div>
+      </div>
+      <div class="priorities__right">
+        <div class="priority-row">
+          <span class="priority-level priority-level--p0 mono">P0</span>
+          <div class="priority-desc"><p>Attendance: add student photo, explicit Present / Absent / Exempted buttons, semester view inline</p></div>
+          <div class="priority-consequence mono small">Used daily · wrong mark = academic consequence</div>
+        </div>
+        <div class="priority-row">
+          <span class="priority-level priority-level--p0 mono">P0</span>
+          <div class="priority-desc"><p>All save actions must confirm visibly · alert bell must show real content</p></div>
+          <div class="priority-consequence mono small">Faculty re-enter data and call IT to verify saves</div>
+        </div>
+        <div class="priority-row">
+          <span class="priority-level priority-level--p1 mono">P1</span>
+          <div class="priority-desc"><p>Assignments: full-row click areas · label all icons · surface submission view on card</p></div>
+          <div class="priority-consequence mono small">Half of students can't complete the flow unassisted</div>
+        </div>
+        <div class="priority-row">
+          <span class="priority-level priority-level--p1 mono">P1</span>
+          <div class="priority-desc"><p>Dashboard redesign: today's timetable + pending tasks + back-subject status</p></div>
+          <div class="priority-consequence mono small">Home screen currently offers nothing useful</div>
+        </div>
+        <div class="priority-row">
+          <span class="priority-level priority-level--p2 mono">P2</span>
+          <div class="priority-desc"><p>Profile: allow direct editing without navigating to Academic Info · fix save action</p></div>
+          <div class="priority-consequence mono small">Basic expectation — broken since at least 6 years</div>
+        </div>
+        <div class="priority-row">
+          <span class="priority-level priority-level--p2 mono">P2</span>
+          <div class="priority-desc"><p>Navigation labels · remove fake-editable fields · fix sidebar layout</p></div>
+          <div class="priority-consequence mono small">Reduces cognitive load + helpdesk calls</div>
+        </div>
+        <div class="priorities__footer">
+          <div class="priorities__footer-left mono small">DESIGN FOR INDUSTRIAL EXPERIENCES · 2026-27 · MITWPU PUNE</div>
+          <div class="priorities__footer-right mono small">Phase 1 Complete → Proceeding to Phase 2 Specifications</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── SLIDE 13 — Section Divider: Assignment 2 ─── -->
+    <section class="slide slide--section-divider" data-slide="13">
+      <div class="divider__left">
+        <div class="divider__watermark">A2</div>
+        <span class="mono divider__phase">PHASE 02 · DEFINE &amp; SPECIFY</span>
+        <h2 class="divider__title">System<br><em>Architecture</em><br>&amp; Specs</h2>
+        <p class="divider__desc">Translating field discoveries into structured environmental models, user personas, technical boundaries, and error-proof interaction specifications.</p>
+      </div>
+      <div class="divider__right">
+        <div class="divider__grid">
+          <div class="divider-card">
+            <span class="divider-card__num mono">01</span>
+            <h3>AEIOU Framework</h3>
+            <p>Deconstructing the academic ecosystem across Activities, Environments, Interactions, Objects, and Users.</p>
+          </div>
+          <div class="divider-card">
+            <span class="divider-card__num mono">02</span>
+            <h3>Problem Statements</h3>
+            <p>Point-of-View (POV) &amp; How-Might-We (HMW) formulations addressing root breakdowns.</p>
+          </div>
+          <div class="divider-card">
+            <span class="divider-card__num mono">03</span>
+            <h3>User Personas</h3>
+            <p>Empathetic profiles of Primary Faculty (Prof. Meena) and Secondary Student (Aarav).</p>
+          </div>
+          <div class="divider-card">
+            <span class="divider-card__num mono">04</span>
+            <h3>Requirements Matrix</h3>
+            <p>Detailed User Requirements vs institutional Business Requirements.</p>
+          </div>
+          <div class="divider-card">
+            <span class="divider-card__num mono">05</span>
+            <h3>Technical Constraints</h3>
+            <p>Legacy backend wrappers, network resilience, RBAC security, and viewport responsiveness.</p>
+          </div>
+          <div class="divider-card">
+            <span class="divider-card__num mono">06</span>
+            <h3>Priority &amp; Failure Modes</h3>
+            <p>2×2 Feature Priority Matrix and end-to-end workflow error mode analysis.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── SLIDE 14 — AEIOU Framework Overview ─── -->
+    <section class="slide slide--aeiou-full" data-slide="14">
+      <div class="aeiou-full__header">
+        <span class="mono section-label">08 — AEIOU FRAMEWORK ANALYSIS</span>
+        <h2 class="serif-title-md">Holistic observation model — <em>MIT-WPU Faculty ERP Ecosystem</em></h2>
+      </div>
+
+      <div class="aeiou-infographic">
+        <!-- LEFT WING -->
+        <div class="aeiou-wing aeiou-wing--left">
+          <!-- Environments (E) -->
+          <div class="aeiou-branch aeiou-branch--e">
+            <div class="aeiou-branch__content">
+              <div class="aeiou-branch__title mono" style="color: #0096C7;">
+                <span class="aeiou-icon">🌱</span> ENVIRONMENTS
+              </div>
+              <ul class="aeiou-branch__list">
+                <li>High-density classrooms with frequent ambient distractions</li>
+                <li>Faculty private cabins with split-screen multitasking</li>
+                <li>Shared basement computer labs with intermittent intranet</li>
+                <li>Campus transit on mobile devices under outdoor glare</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Objects (O) -->
+          <div class="aeiou-branch aeiou-branch--o">
+            <div class="aeiou-branch__content">
+              <div class="aeiou-branch__title mono" style="color: #F77F00;">
+                <span class="aeiou-icon">📦</span> OBJECTS
+              </div>
+              <ul class="aeiou-branch__list">
+                <li>Desktop monitors (1080p legacy aspect ratio)</li>
+                <li>Personal laptops &amp; mobile browsers</li>
+                <li>Student PRN cards &amp; course syllabus sheets</li>
+                <li>Physical paper registers kept as emergency fallback</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- CENTER SPINE (Transparent Diagram Asset) -->
+        <div class="aeiou-spine">
+          <img src="aeiou-full-diagram.png" alt="AEIOU Framework Diagram" class="aeiou-spine-img" />
+        </div>
+
+        <!-- RIGHT WING -->
+        <div class="aeiou-wing aeiou-wing--right">
+          <!-- Activities (A) -->
+          <div class="aeiou-branch aeiou-branch--a">
+            <div class="aeiou-branch__content">
+              <div class="aeiou-branch__title mono" style="color: #E63946;">
+                <span class="aeiou-icon">📋</span> ACTIVITIES
+              </div>
+              <ul class="aeiou-branch__list">
+                <li>Marking daily roll-calls within 3-min lecture changeovers</li>
+                <li>Continuous Internal Assessment (CIA) marks bulk entry</li>
+                <li>Assignment authoring, rubric attachments &amp; deadlines</li>
+                <li>Weekly timetable lookup &amp; lecture rescheduling</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Interactions (I) -->
+          <div class="aeiou-branch aeiou-branch--i">
+            <div class="aeiou-branch__content">
+              <div class="aeiou-branch__title mono" style="color: #06D6A0;">
+                <span class="aeiou-icon">👥</span> INTERACTIONS
+              </div>
+              <ul class="aeiou-branch__list">
+                <li>Single click vs double-click hidden interaction logic</li>
+                <li>Silent save feedback creating anxiety &amp; duplicate entries</li>
+                <li>Faculty ↔ Student attendance disputes &amp; grade reviews</li>
+                <li>Helpdesk ticket escalations for locked semester edits</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Users (U) -->
+          <div class="aeiou-branch aeiou-branch--u">
+            <div class="aeiou-branch__content">
+              <div class="aeiou-branch__title mono" style="color: #E76F51;">
+                <span class="aeiou-icon">👤</span> USERS
+              </div>
+              <ul class="aeiou-branch__list">
+                <li><strong>Primary:</strong> Teaching Faculty (Prof. Meena R., ~6 yrs exp)</li>
+                <li><strong>Secondary:</strong> Undergraduate students tracking 75% threshold</li>
+                <li><strong>Tertiary:</strong> Department Heads &amp; Academic Exam cell</li>
+                <li><strong>System:</strong> IT portal administrators managing overrides</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── SLIDE 15 — AEIOU Context Matrix ─── -->
+    <section class="slide slide--aeiou" data-slide="15">
+      <div>
+        <span class="mono section-label">08 — AEIOU CONTEXTUAL MATRIX</span>
+        <h2 class="serif-title-md">Deep-dive environmental breakdown — <em>Operational realities</em></h2>
+      </div>
+      <div class="aeiou-matrix-grid">
+        <div class="matrix-col matrix-col--a">
+          <div class="matrix-col__header">
+            <div class="matrix-col__letter">A</div>
+            <h3 class="matrix-col__title">Activities</h3>
+          </div>
+          <ul>
+            <li><strong>Roll-call marking</strong> under 3-min lecture transition window</li>
+            <li><strong>Continuous Internal Assessment</strong> (CIA) marks bulk entry</li>
+            <li><strong>Assignment authoring</strong>, rubric attachment &amp; deadline setting</li>
+            <li><strong>Weekly timetable lookup</strong> and lecture rescheduling</li>
+            <li><strong>Faculty profile editing</strong> and contact information updates</li>
+          </ul>
+          <div class="matrix-insight-box">
+            <strong>Key Insight:</strong> Tasks are performed under acute time pressure between teaching periods.
+          </div>
+        </div>
+
+        <div class="matrix-col matrix-col--e">
+          <div class="matrix-col__header">
+            <div class="matrix-col__letter">E</div>
+            <h3 class="matrix-col__title">Environments</h3>
+          </div>
+          <ul>
+            <li><strong>Crowded Classrooms:</strong> High distraction, ambient noise, standing posture</li>
+            <li><strong>Faculty Cabin:</strong> Multi-tasking, shared desktop, telephone interruptions</li>
+            <li><strong>Basement Computer Labs:</strong> Intermittent intranet connectivity</li>
+            <li><strong>Mobile on-campus:</strong> Glare, 4G/Wi-Fi handoff dropouts</li>
+          </ul>
+          <div class="matrix-insight-box">
+            <strong>Key Insight:</strong> High cognitive load requires zero-error, high-contrast touch affordances.
+          </div>
+        </div>
+
+        <div class="matrix-col matrix-col--i">
+          <div class="matrix-col__header">
+            <div class="matrix-col__letter">I</div>
+            <h3 class="matrix-col__title">Interactions</h3>
+          </div>
+          <ul>
+            <li><strong>System Feedback:</strong> Silent save actions force redundant clicks</li>
+            <li><strong>Click Affordances:</strong> Icon-only hitboxes causing repeated misclicks</li>
+            <li><strong>Peer Verification:</strong> Calling fellow professors to check if marks saved</li>
+            <li><strong>Helpdesk Escalation:</strong> Mandatory manual requests to correct locked errors</li>
+          </ul>
+          <div class="matrix-insight-box">
+            <strong>Key Insight:</strong> Absence of visible state confirmation destroys user trust.
+          </div>
+        </div>
+
+        <div class="matrix-col matrix-col--o">
+          <div class="matrix-col__header">
+            <div class="matrix-col__letter">O</div>
+            <h3 class="matrix-col__title">Objects</h3>
+          </div>
+          <ul>
+            <li><strong>Desktop Terminals:</strong> 1080p legacy aspect ratio monitors</li>
+            <li><strong>Personal Laptops:</strong> Variable display scaling (125%–150%)</li>
+            <li><strong>Smartphones:</strong> Faculty using mobile browsers for quick checks</li>
+            <li><strong>Physical Registers:</strong> Paper scratchpads kept as fallback safety net</li>
+          </ul>
+          <div class="matrix-insight-box">
+            <strong>Key Insight:</strong> Faculty rely on paper backup registers due to low ERP trust.
+          </div>
+        </div>
+
+        <div class="matrix-col matrix-col--u">
+          <div class="matrix-col__header">
+            <div class="matrix-col__letter">U</div>
+            <h3 class="matrix-col__title">Users</h3>
+          </div>
+          <ul>
+            <li><strong>Primary:</strong> Teaching Faculty (Prof. Meena R., ~6 yrs exp)</li>
+            <li><strong>Secondary:</strong> B.Tech/B.Des Students checking attendance &amp; marks</li>
+            <li><strong>Tertiary:</strong> Department Heads monitoring syllabus completion</li>
+            <li><strong>Administrative:</strong> IT Staff managing permission overrides</li>
+          </ul>
+          <div class="matrix-insight-box">
+            <strong>Key Insight:</strong> Diverse tech literacy demands standard, self-explanatory UI patterns.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── SLIDE 16 — Problem Statements ─── -->
+    <section class="slide slide--problems" data-slide="16">
+      <div>
+        <span class="mono section-label">09 — CORE PROBLEM STATEMENTS &amp; POV</span>
+        <h2 class="serif-title-md">Three primary focus areas — <em>Attendance, Assignments &amp; Side Menu</em></h2>
+      </div>
+      <div class="problems-grid">
+        <!-- Problem 01: Attendance -->
+        <div class="problem-card">
+          <div class="problem-card__top">
+            <span class="mono small accent-red">CORE 01 · ATTENDANCE</span>
+            <span class="req-badge req-badge--p0">P0 CRITICAL</span>
+          </div>
+          <h3>Attendance Marking &amp; Feedback Failure</h3>
+          <ul class="problem-card__points">
+            <li><strong>PRN-Only Display:</strong> Student list has no photos, making visual recognition impossible under time pressure.</li>
+            <li><strong>Hidden Click Logic:</strong> 1-click marks Present, double-click toggles Absent, and "Exempted" state is undiscoverable.</li>
+            <li><strong>Silent Saves:</strong> Zero confirmation toast on submit, causing faculty anxiety and accidental re-marking.</li>
+          </ul>
+          <div class="problem-card__pov">
+            <strong>POV:</strong> Faculty need an immediate, error-proof way to identify and mark students because hidden interaction logic and silent saves risk incorrect academic records and student debarment.
+          </div>
+          <div class="problem-card__hmw">
+            💡 <strong>HMW:</strong> Provide 1-tap photo-based roll-call with persistent, verified save confirmation receipts?
+          </div>
+        </div>
+
+        <!-- Problem 02: Assignments -->
+        <div class="problem-card">
+          <div class="problem-card__top">
+            <span class="mono small accent-green">CORE 02 · ASSIGNMENTS</span>
+            <span class="req-badge req-badge--p1">P1 HIGH</span>
+          </div>
+          <h3>Assignment Creation &amp; Submission Void</h3>
+          <ul class="problem-card__points">
+            <li><strong>Ambiguous "Hold" Feature:</strong> Vague toggle labels cause faculty to fear deleting entire assignment drafts.</li>
+            <li><strong>Icon-Only Hitboxes:</strong> Clickable areas are limited to tiny icons instead of full table rows.</li>
+            <li><strong>Buried Submissions Hub:</strong> "View Submissions" action is hidden inside submenus, leaving student submissions unreviewed.</li>
+          </ul>
+          <div class="problem-card__pov">
+            <strong>POV:</strong> Educators and students need transparent assignment tracking because concealed submission links and unclear format rules stall grading and lead to missed deadlines.
+          </div>
+          <div class="problem-card__hmw">
+            💡 <strong>HMW:</strong> Surface real-time submission counts on cards with clear dual actions (Save Draft vs Publish)?
+          </div>
+        </div>
+
+        <!-- Problem 03: Side Menu -->
+        <div class="problem-card">
+          <div class="problem-card__top">
+            <span class="mono small accent-orange">CORE 03 · SIDE MENU</span>
+            <span class="req-badge req-badge--p1">P1 HIGH</span>
+          </div>
+          <h3>Side Menu &amp; Navigation Redesign</h3>
+          <ul class="problem-card__points">
+            <li><strong>Cluttered Information Architecture:</strong> Critical daily tools (today's schedule, roll calls, submissions) are buried in deep submenus.</li>
+            <li><strong>Broken Viewport Layout:</strong> Sidebar does not fill viewport height and has inconsistent font hierarchy.</li>
+            <li><strong>Pseudo-Interactivity:</strong> Misleading "edit" labels on non-editable fields and slow page transition speeds.</li>
+          </ul>
+          <div class="problem-card__pov">
+            <strong>POV:</strong> Faculty users need a persistent, intuitive navigation hierarchy because a cluttered side menu forces unnecessary cognitive load and reliance on helpdesk support.
+          </div>
+          <div class="problem-card__hmw">
+            💡 <strong>HMW:</strong> Restructure the side menu with clear visual hierarchy, full-height responsiveness, and 1-click access to daily priorities?
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── SLIDE 17 — Personas ─── -->
+    <section class="slide slide--personas" data-slide="17">
+      <div>
+        <span class="mono section-label">10 — B2B FACULTY PERSONAS</span>
+        <h2 class="serif-title-md">Primary user archetypes — <em>Field interviews with MIT-WPU Faculty</em></h2>
+      </div>
+      <div class="personas-split">
+        <!-- Faculty Persona 1: Prof. Ashish Singh Tomar -->
+        <div class="persona-box">
+          <div class="persona-left">
+            <div class="persona-avatar">AT</div>
+            <h3 class="persona-name">Prof. Ashish<br>Singh Tomar</h3>
+            <p class="persona-role">Assistant Professor · School of Design (SOD)<br>MIT-WPU Pune · Studio Faculty</p>
+            <span class="persona-tag">FACULTY PERSONA 01</span>
+            <div class="persona-quote">"I shouldn't have to fight the interface just to take attendance or find student submissions. The side menu needs to give me direct 1-click access."</div>
+          </div>
+          <div class="persona-right">
+            <div class="persona-section">
+              <h4 class="mono accent-green">CORE WORKFLOW GOALS</h4>
+              <ul>
+                <li>Record attendance rapidly during tight lecture transition windows</li>
+                <li>Track and review design assignment submissions without buried menus</li>
+                <li>Navigate seamlessly via a clean, persistent sidebar menu</li>
+                <li>Access daily timetable schedule and room allocations instantly</li>
+              </ul>
+            </div>
+            <div class="persona-section">
+              <h4 class="mono accent-red">CRITICAL FRUSTRATIONS</h4>
+              <ul>
+                <li>PRN-only roll-calls with undiscoverable click/double-click rules</li>
+                <li>Side menu clutter hiding daily essential teaching modules in deep tiers</li>
+                <li>"View Submissions" action buried under unlabelled ellipsis icons</li>
+                <li>Zero feedback upon saving attendance, causing doubt and repeated checks</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Faculty Persona 2: Prof. Poornima -->
+        <div class="persona-box">
+          <div class="persona-left">
+            <div class="persona-avatar" style="background: #4A6B8A;">PM</div>
+            <h3 class="persona-name">Prof.<br>Poornima</h3>
+            <p class="persona-role">Assistant Professor · Department of Design<br>MIT-WPU Pune · Course Coordinator</p>
+            <span class="persona-tag" style="background: #E8EDF5; color: #4A6B8A;">FACULTY PERSONA 02</span>
+            <div class="persona-quote">"When grading continuous assessments and managing course assignments, I need absolute clarity on system state. Right now, saves give zero confirmation."</div>
+          </div>
+          <div class="persona-right">
+            <div class="persona-section">
+              <h4 class="mono accent-green">CORE WORKFLOW GOALS</h4>
+              <ul>
+                <li>Enter Continuous Internal Assessment (CIA) marks with full confidence</li>
+                <li>Set up assignments with clear draft saving ("Hold") vs publishing</li>
+                <li>View student semester-level attendance percentages inline</li>
+                <li>Utilize a responsive side menu that fills the screen properly</li>
+              </ul>
+            </div>
+            <div class="persona-section">
+              <h4 class="mono accent-red">CRITICAL FRUSTRATIONS</h4>
+              <ul>
+                <li>Ambiguous "Hold" button in assignment form feared to delete drafts</li>
+                <li>Sidebar menu not filling screen height and causing excessive scrolling</li>
+                <li>Icon-only click hitboxes instead of full-row clickable cards</li>
+                <li>Notification bell badge shows an active dot but opens empty lists</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── SLIDE 18 — Requirements Matrix ─── -->
+    <section class="slide slide--requirements" data-slide="18">
+      <div>
+        <span class="mono section-label">11 — REQUIREMENTS SPECIFICATION</span>
+        <h2 class="serif-title-md">User Requirements vs <em>Institutional Business Requirements</em></h2>
+      </div>
+      <div class="reqs-split">
+        <!-- User Requirements -->
+        <div class="reqs-col reqs-col--user">
+          <div class="profile__goals" style="margin-bottom: 0;">
+            <span class="mono section-label accent-green">USER REQUIREMENTS (UX &amp; FUNCTIONAL)</span>
+          </div>
+          <div class="reqs-list">
+            <div class="req-item">
+              <span class="req-badge req-badge--p0">UR-01 · P0</span>
+              <div class="req-content">
+                <h4>Visual Student Identification &amp; 1-Tap Toggle</h4>
+                <p>Display student profile photo alongside Name and PRN with explicit Present / Absent / Exempt buttons to eliminate identification errors.</p>
+              </div>
+            </div>
+            <div class="req-item">
+              <span class="req-badge req-badge--p0">UR-02 · P0</span>
+              <div class="req-content">
+                <h4>Deterministic Save Feedback &amp; Audit Badges</h4>
+                <p>Every save action must trigger a persistent toast receipt with exact timestamp, session ID, and record count.</p>
+              </div>
+            </div>
+            <div class="req-item">
+              <span class="req-badge req-badge--p1">UR-03 · P1</span>
+              <div class="req-content">
+                <h4>Contextual "Today's Agenda" Dashboard</h4>
+                <p>Replace outdated semester stats with active day schedule, upcoming lectures, and pending un-submitted roll-calls.</p>
+              </div>
+            </div>
+            <div class="req-item">
+              <span class="req-badge req-badge--p1">UR-04 · P1</span>
+              <div class="req-content">
+                <h4>Streamlined Assignment Submission Portal</h4>
+                <p>Surface "View Submissions" directly on cards with submission counts (e.g. 48/60) and full-row click hitboxes.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Business Requirements -->
+        <div class="reqs-col reqs-col--biz">
+          <div class="profile__goals" style="margin-bottom: 0;">
+            <span class="mono section-label accent-purple">BUSINESS &amp; INSTITUTIONAL REQUIREMENTS</span>
+          </div>
+          <div class="reqs-list">
+            <div class="req-item">
+              <span class="req-badge req-badge--biz">BR-01</span>
+              <div class="req-content">
+                <h4>Statutory Compliance &amp; UGC Attendance Auditing</h4>
+                <p>Maintain immutable, tamper-evident attendance audit logs to fulfill university regulatory and NAAC/NBA accreditation criteria.</p>
+              </div>
+            </div>
+            <div class="req-item">
+              <span class="req-badge req-badge--biz">BR-02</span>
+              <div class="req-content">
+                <h4>85% Reduction in IT Helpdesk Manual Overrides</h4>
+                <p>Eliminate attendance-correction tickets through a built-in 24-hour self-service faculty grace edit window.</p>
+              </div>
+            </div>
+            <div class="req-item">
+              <span class="req-badge req-badge--biz">BR-03</span>
+              <div class="req-content">
+                <h4>Timely CIA Marks Submission Compliance</h4>
+                <p>Automated reminder triggers ensuring 100% on-time grade export prior to semester examination lock dates.</p>
+              </div>
+            </div>
+            <div class="req-item">
+              <span class="req-badge req-badge--biz">BR-04</span>
+              <div class="req-content">
+                <h4>Student Privacy &amp; Data Shielding (FERPA Alignment)</h4>
+                <p>Restrict cross-departmental directory searches to prevent unauthorized student phone and email scraping.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── SLIDE 19 — Technical Constraints ─── -->
+    <section class="slide slide--constraints" data-slide="19">
+      <div>
+        <span class="mono section-label">12 — TECHNICAL CONSTRAINTS</span>
+        <h2 class="serif-title-md">Architectural boundaries &amp; <em>engineering feasibility</em></h2>
+      </div>
+      <div class="constraints-grid">
+        <div class="constraint-card">
+          <div class="constraint-icon">⚙️</div>
+          <div class="constraint-body">
+            <span class="mono small accent-red">TC-01 · BACKEND INTEGRATION</span>
+            <h3>Legacy ERP Wrapper &amp; Database Locking</h3>
+            <p>The frontend redesign must interface with existing legacy REST/SOAP wrappers. Relational database locks prevent arbitrary asynchronous schema alterations.</p>
+            <div class="constraint-impact">
+              <strong>Impact on Design:</strong> Mutations must support batch committing and optimistic UI updates to mask backend processing latency.
+            </div>
+          </div>
+        </div>
+
+        <div class="constraint-card">
+          <div class="constraint-icon">📱</div>
+          <div class="constraint-body">
+            <span class="mono small accent-green">TC-02 · VIEWPORT SCALING</span>
+            <h3>Multi-Device Responsive Breakpoints</h3>
+            <p>Portal must render flawlessly across 24-inch faculty cabin desktops (1920×1080), classroom smart lecterns (1366×768), and smartphones (375px–430px).</p>
+            <div class="constraint-impact">
+              <strong>Impact on Design:</strong> Touch targets must adhere to minimum 44×44px standards with stacked mobile fallback tables.
+            </div>
+          </div>
+        </div>
+
+        <div class="constraint-card">
+          <div class="constraint-icon">📡</div>
+          <div class="constraint-body">
+            <span class="mono small accent-orange">TC-03 · NETWORK RESILIENCE</span>
+            <h3>Offline Tolerance in Shielded Labs</h3>
+            <p>Concrete basement lecture halls and labs suffer intermittent Wi-Fi drops. The UI cannot fail catastrophically during network dropouts.</p>
+            <div class="constraint-impact">
+              <strong>Impact on Design:</strong> Local storage session caching with automatic retry queue to guarantee zero attendance data loss.
+            </div>
+          </div>
+        </div>
+
+        <div class="constraint-card">
+          <div class="constraint-icon">🔒</div>
+          <div class="constraint-body">
+            <span class="mono small accent-purple">TC-04 · SECURITY &amp; AUTH</span>
+            <h3>Role-Based Access Control &amp; University SSO</h3>
+            <p>Authentication relies on university-wide SAML 2.0 / OAuth2 SSO. Distinct permission scopes divide Adjunct Faculty, Permanent Faculty, HOD, and Students.</p>
+            <div class="constraint-impact">
+              <strong>Impact on Design:</strong> Contextual feature gating with clear permission feedback instead of mysterious broken buttons.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── SLIDE 20 — Feature Priority Matrix ─── -->
+    <section class="slide slide--priority-matrix" data-slide="20">
+      <div>
+        <span class="mono section-label">13 — FEATURE PRIORITY MATRIX</span>
+        <h2 class="serif-title-md">Impact vs Effort prioritization — <em>MoSCoW roadmap</em></h2>
+      </div>
+      <div class="matrix-2x2-wrapper">
+        <div class="y-axis-label mono small">IMPACT (HIGH ↑ / LOW ↓)</div>
+        <div class="matrix-2x2">
+          <!-- Q1: Quick Wins -->
+          <div class="matrix-quadrant quadrant--q1">
+            <div class="quadrant-header">
+              <h3>Quick Wins (P0)</h3>
+              <span class="mono small accent-green">HIGH IMPACT · LOW EFFORT</span>
+            </div>
+            <ul class="quadrant-features">
+              <li><span class="feature-check">✓</span> Student photo cards for visual roll-call identification</li>
+              <li><span class="feature-check">✓</span> Explicit 1-tap Present / Absent / Exempted segmented buttons</li>
+              <li><span class="feature-check">✓</span> Instant toast feedback with verified save timestamps</li>
+              <li><span class="feature-check">✓</span> Fix broken notification bell to show active message popover</li>
+              <li><span class="feature-check">✓</span> Expand click hitboxes from icon-only to full table rows</li>
+            </ul>
+          </div>
+
+          <!-- Q2: Strategic Core -->
+          <div class="matrix-quadrant quadrant--q2">
+            <div class="quadrant-header">
+              <h3>Strategic Core (P1)</h3>
+              <span class="mono small accent-blue">HIGH IMPACT · HIGH EFFORT</span>
+            </div>
+            <ul class="quadrant-features">
+              <li><span class="feature-check">✓</span> Redesigned "Today's Agenda" timetable &amp; pending task hub</li>
+              <li><span class="feature-check">✓</span> Integrated Assignment Submissions &amp; batch grading viewer</li>
+              <li><span class="feature-check">✓</span> 24-hour self-service attendance correction grace window</li>
+              <li><span class="feature-check">✓</span> Real-time attendance percentage analytics &amp; student alerts</li>
+            </ul>
+          </div>
+
+          <!-- Q3: Fill-ins -->
+          <div class="matrix-quadrant quadrant--q3">
+            <div class="quadrant-header">
+              <h3>Fill-ins &amp; Polish (P2)</h3>
+              <span class="mono small accent-orange">LOW IMPACT · LOW EFFORT</span>
+            </div>
+            <ul class="quadrant-features">
+              <li><span class="feature-check">✓</span> Self-service faculty profile editing without deep navigation</li>
+              <li><span class="feature-check">✓</span> Keyboard navigation shortcuts for rapid roll-call (P/A keys)</li>
+              <li><span class="feature-check">✓</span> Visual theme toggle (Light / High Contrast Mode)</li>
+            </ul>
+          </div>
+
+          <!-- Q4: Deprioritized -->
+          <div class="matrix-quadrant quadrant--q4">
+            <div class="quadrant-header">
+              <h3>Deprioritized / Out of Scope</h3>
+              <span class="mono small accent-red">LOW IMPACT · HIGH EFFORT</span>
+            </div>
+            <ul class="quadrant-features">
+              <li><span class="feature-check">✕</span> Custom built-in video conferencing tool (use Zoom/Teams)</li>
+              <li><span class="feature-check">✕</span> AI automatic syllabus lesson generator</li>
+              <li><span class="feature-check">✕</span> Social networking feed for student campus updates</li>
+            </ul>
+          </div>
+        </div>
+        <div class="x-axis-label mono small">EFFORT (LOW ← / HIGH →)</div>
+      </div>
+    </section>
+
+    <!-- ─── SLIDE 21 — Workflow & Failure Modes: Attendance ─── -->
+    <section class="slide slide--workflow-errors" data-slide="21">
+      <div>
+        <span class="mono section-label">14 — WORKFLOW FAILURE MODES: ATTENDANCE</span>
+        <h2 class="serif-title-md">End-to-end attendance flow — <em>Failure points &amp; architectural remedies</em></h2>
+      </div>
+      <div class="error-table-container">
+        <table class="error-table">
+          <thead>
+            <tr>
+              <th style="width: 80px;">Step</th>
+              <th style="width: 170px;">Action &amp; Intent</th>
+              <th style="width: 260px;">Potential Failure / Error State</th>
+              <th style="width: 170px;">Consequence &amp; Severity</th>
+              <th>Architectural UI Remedy</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="step-badge">STEP 1</span></td>
+              <td><strong>Course Selection</strong><br><span class="mono small">Navigate &amp; pick class</span></td>
+              <td><span class="error-highlight">⚠️ Dropdown defaults to past semester;</span> session timeout logs user out mid-selection.</td>
+              <td>Faculty inadvertently selects obsolete division. <span class="mono small accent-orange">(MED)</span></td>
+              <td><span class="remedy-highlight">✓ Contextual Smart Default:</span> Pre-selects active day's ongoing lecture slot based on current system time.</td>
+            </tr>
+            <tr>
+              <td><span class="step-badge">STEP 2</span></td>
+              <td><strong>Student Identification</strong><br><span class="mono small">Locate student in list</span></td>
+              <td><span class="error-highlight">❌ PRN-only listing without photos;</span> homonym names lead to mistagging students.</td>
+              <td>Wrong student marked absent; disciplinary disputes. <span class="mono small accent-red">(HIGH)</span></td>
+              <td><span class="remedy-highlight">✓ Visual Avatar Cards:</span> High-res photo + Full Name + PRN badge with instant keyboard search filter.</td>
+            </tr>
+            <tr>
+              <td><span class="step-badge">STEP 3</span></td>
+              <td><strong>Mark Status</strong><br><span class="mono small">Toggle P / A / E</span></td>
+              <td><span class="error-highlight">❌ Double-click hidden logic;</span> single click sets Present, double-click sets Absent without indicator.</td>
+              <td>Unintended status changes; zero visual clarity. <span class="mono small accent-red">(CRITICAL)</span></td>
+              <td><span class="remedy-highlight">✓ Segmented 3-Way Selector:</span> Explicit [Present] [Absent] [Exempt] pill buttons with distinct color coding.</td>
+            </tr>
+            <tr>
+              <td><span class="step-badge">STEP 4</span></td>
+              <td><strong>Save &amp; Commit</strong><br><span class="mono small">Persist to database</span></td>
+              <td><span class="error-highlight">❌ Silent save;</span> button clicks with zero confirmation toast or loading indicator.</td>
+              <td>Faculty exits unsure; repeatedly resubmits or loses data. <span class="mono small accent-red">(HIGH)</span></td>
+              <td><span class="remedy-highlight">✓ Unmissable Toast Receipt:</span> Floating badge confirming <em>"Saved 58/60 Records at 10:14 AM"</em> with undo option.</td>
+            </tr>
+            <tr>
+              <td><span class="step-badge">STEP 5</span></td>
+              <td><strong>Post-Session Review</strong><br><span class="mono small">Verify recorded stats</span></td>
+              <td><span class="error-highlight">⚠️ Permanent immediate lockout;</span> errors require filing formal IT helpdesk tickets.</td>
+              <td>Support backlog; unresolved student grievances. <span class="mono small accent-orange">(MED)</span></td>
+              <td><span class="remedy-highlight">✓ 24-Hour Grace Edit Window:</span> Faculty can adjust submissions self-service with audit changelog.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ─── SLIDE 22 — Workflow & Failure Modes: Assignment ─── -->
+    <section class="slide slide--workflow-errors" data-slide="22">
+      <div>
+        <span class="mono section-label">14 — WORKFLOW FAILURE MODES: ASSIGNMENTS</span>
+        <h2 class="serif-title-md">Assignment lifecycle — <em>Failure points &amp; architectural remedies</em></h2>
+      </div>
+      <div class="error-table-container">
+        <table class="error-table">
+          <thead>
+            <tr>
+              <th style="width: 80px;">Step</th>
+              <th style="width: 170px;">Action &amp; Intent</th>
+              <th style="width: 260px;">Potential Failure / Error State</th>
+              <th style="width: 170px;">Consequence &amp; Severity</th>
+              <th>Architectural UI Remedy</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="step-badge">STEP 1</span></td>
+              <td><strong>Create Brief</strong><br><span class="mono small">Fill assignment form</span></td>
+              <td><span class="error-highlight">⚠️ Ambiguous "Hold" button;</span> faculty clicks thinking it saves draft, but it disables publishing.</td>
+              <td>Draft lost or never visible to students. <span class="mono small accent-orange">(MED)</span></td>
+              <td><span class="remedy-highlight">✓ Clear Dual CTAs:</span> Distinct <em>"Save Draft"</em> and <em>"Publish to Batch"</em> buttons with explanatory tooltips.</td>
+            </tr>
+            <tr>
+              <td><span class="step-badge">STEP 2</span></td>
+              <td><strong>Publish &amp; Broadcast</strong><br><span class="mono small">Notify student batch</span></td>
+              <td><span class="error-highlight">❌ Ghost Notification Bell;</span> red badge fires but empty dropdown renders on student side.</td>
+              <td>Students miss deadlines; faculty receives email spam. <span class="mono small accent-red">(HIGH)</span></td>
+              <td><span class="remedy-highlight">✓ Real-Time Push Notification:</span> In-app active notification banner + student portal calendar integration.</td>
+            </tr>
+            <tr>
+              <td><span class="step-badge">STEP 3</span></td>
+              <td><strong>Student Upload</strong><br><span class="mono small">Submit deliverables</span></td>
+              <td><span class="error-highlight">❌ "Soft copy vs Hard copy" confusion;</span> unsupported format silently fails to upload.</td>
+              <td>Student believes file submitted; zero submission logged. <span class="mono small accent-red">(CRITICAL)</span></td>
+              <td><span class="remedy-highlight">✓ Verified Upload Receipt:</span> File type validator, upload progress bar, and instant downloadable PDF timestamp receipt.</td>
+            </tr>
+            <tr>
+              <td><span class="step-badge">STEP 4</span></td>
+              <td><strong>Faculty Review</strong><br><span class="mono small">Evaluate submissions</span></td>
+              <td><span class="error-highlight">❌ "View Submissions" buried;</span> hidden inside tiny unlabelled 3-dot icon.</td>
+              <td>Faculty unaware students have submitted; grading stalls. <span class="mono small accent-red">(HIGH)</span></td>
+              <td><span class="remedy-highlight">✓ Prominent Review Hub:</span> Direct <em>"Review Submissions (48/60)"</em> button directly on assignment card.</td>
+            </tr>
+            <tr>
+              <td><span class="step-badge">STEP 5</span></td>
+              <td><strong>Grade Release</strong><br><span class="mono small">Publish CIA scores</span></td>
+              <td><span class="error-highlight">⚠️ Batch sync timeout;</span> marks entered fail to sync with controller of exams database.</td>
+              <td>Discrepancies in official university transcript. <span class="mono small accent-red">(HIGH)</span></td>
+              <td><span class="remedy-highlight">✓ Asynchronous Sync with Retry:</span> Local cache retention with visual sync status checkmark and exportable CSV.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ─── SLIDE 23 — Synthesis & Next Steps ─── -->
+    <section class="slide slide--roadmap" data-slide="23">
+      <div>
+        <span class="mono section-label">15 — SYNTHESIS &amp; ROADMAP</span>
+        <h2 class="serif-title-md">Evolutionary project trajectory — <em>Next design phases</em></h2>
+      </div>
+      <div class="roadmap-timeline">
+        <div class="roadmap-card roadmap-card--active">
+          <span class="mono roadmap-card__phase accent-green">PHASE 01 · COMPLETED</span>
+          <h3>Discover</h3>
+          <p>Contextual inquiry, on-site shadowing, user transcripts, and affinity clustering.</p>
+          <ul>
+            <li>✓ 45+ Raw field observations</li>
+            <li>✓ 6 Core breakdown themes</li>
+            <li>✓ Initial priority ranking</li>
+          </ul>
+        </div>
+
+        <div class="roadmap-card roadmap-card--active">
+          <span class="mono roadmap-card__phase accent-green">PHASE 02 · CURRENT</span>
+          <h3>Define &amp; Specify</h3>
+          <p>AEIOU framework, personas, user &amp; business requirements, constraints, and error matrices.</p>
+          <ul>
+            <li>✓ AEIOU Ecosystem Matrix</li>
+            <li>✓ Dual Persona Archetypes</li>
+            <li>✓ Technical Constraints &amp; Failure Modes</li>
+          </ul>
+        </div>
+
+        <div class="roadmap-card roadmap-card--next">
+          <span class="mono roadmap-card__phase accent-orange">PHASE 03 · UPCOMING</span>
+          <h3>Design &amp; Prototype</h3>
+          <p>Information Architecture restructure, low-fidelity wireframing, and interactive UI prototyping.</p>
+          <ul>
+            <li>→ Full Information Architecture Map</li>
+            <li>→ Responsive Component Design System</li>
+            <li>→ Hi-Fi Interactive Figma Prototype</li>
+          </ul>
+        </div>
+
+        <div class="roadmap-card roadmap-card--future">
+          <span class="mono roadmap-card__phase accent-muted">PHASE 04 · VALIDATION</span>
+          <h3>Test &amp; Refine</h3>
+          <p>Usability benchmarking with faculty and students, cognitive walkthroughs, and handoff specs.</p>
+          <ul>
+            <li>→ Usability Task Completion Testing</li>
+            <li>→ System Usability Scale (SUS) Benchmark</li>
+            <li>→ Engineering Handoff Documentation</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- ====== NAVIGATION ====== -->
+  <nav class="nav-bar">
+    <button class="nav-btn nav-btn--prev" id="prevBtn">← PREV</button>
+    <div class="nav-dots" id="navDots"></div>
+    <button class="nav-btn nav-btn--next" id="nextBtn">NEXT →</button>
+  </nav>
+
+  <!-- ====== SLIDE NUMBER ====== -->
+  <div class="slide-counter" id="slideCounter">01 / 23</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
