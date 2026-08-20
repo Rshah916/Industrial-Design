@@ -789,83 +789,80 @@
     <section class="slide slide--priority-matrix" data-slide="18">
       <div>
         <span class="mono section-label">13 — FEATURE PRIORITY MATRIX</span>
-        <h2 class="serif-title-md">Feature Priority Matrix — <em>Redesign Action Roadmap</em></h2>
+        <h2 class="serif-title-md">Feature Priority Matrix — <em>Impact vs. Effort Graph</em></h2>
       </div>
 
-      <div class="priority-table-container">
-        <table class="priority-table">
-          <thead>
-            <tr>
-              <th style="width: 150px;">Priority Tier</th>
-              <th style="width: 170px;">Module Area</th>
-              <th style="width: 320px;">Feature &amp; Redesign Action</th>
-              <th>Target User Need &amp; Value</th>
-            </tr>
-          </thead>
-          <tbody>
-            <!-- P0 Critical -->
-            <tr>
-              <td><span class="req-badge req-badge--p0">P0 · CRITICAL</span></td>
-              <td><strong>Attendance Module</strong></td>
-              <td><strong>Visual Student Photo Cards &amp; 1-Tap Buttons</strong><br><span class="mono small">Photo + Name + PRN with explicit [Present] [Absent] [Exempt] pills</span></td>
-              <td>Eliminates PRN mistagging and removes hidden double-click confusion.</td>
-            </tr>
-            <tr>
-              <td><span class="req-badge req-badge--p0">P0 · CRITICAL</span></td>
-              <td><strong>System Feedback</strong></td>
-              <td><strong>Clear Save Confirmation Messages</strong><br><span class="mono small">Floating save toast with time, date, and record count receipt</span></td>
-              <td>Gives faculty 100% confidence that data was saved; stops repeated edits.</td>
-            </tr>
-            <tr>
-              <td><span class="req-badge req-badge--p0">P0 · CRITICAL</span></td>
-              <td><strong>Navigation &amp; Menu</strong></td>
-              <td><strong>Full-Height Responsive Side Menu</strong><br><span class="mono small">Fix layout breaks, expand hitboxes from icon-only to full rows</span></td>
-              <td>Provides 1-click access to daily priorities without menu clutter.</td>
-            </tr>
+      <div class="priority-graph-wrapper">
+        <!-- Y-AXIS GRAPH LABEL -->
+        <div class="graph-y-axis mono small">HIGH IMPACT ↑ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; LOW IMPACT ↓</div>
 
-            <!-- P1 High -->
-            <tr>
-              <td><span class="req-badge req-badge--p1">P1 · HIGH</span></td>
-              <td><strong>Assignments Module</strong></td>
-              <td><strong>Submissions Review Hub on Cards</strong><br><span class="mono small">Prominent "Review Submissions (48/60)" button + clear Draft/Publish CTAs</span></td>
-              <td>Prevents unreviewed student submissions and clarifies draft saving.</td>
-            </tr>
-            <tr>
-              <td><span class="req-badge req-badge--p1">P1 · HIGH</span></td>
-              <td><strong>Dashboard</strong></td>
-              <td><strong>"Today's Schedule &amp; Tasks" Hub</strong><br><span class="mono small">Replaces old semester stats with active day's lectures and pending tasks</span></td>
-              <td>Surfaces immediate daily priorities the moment faculty logs in.</td>
-            </tr>
-            <tr>
-              <td><span class="req-badge req-badge--p1">P1 · HIGH</span></td>
-              <td><strong>Attendance Module</strong></td>
-              <td><strong>24-Hour Self-Service Correction Window</strong><br><span class="mono small">Allows faculty to adjust roll-calls self-service with audit logs</span></td>
-              <td>Dramatically reduces IT support tickets for attendance edits.</td>
-            </tr>
+        <!-- 4-QUADRANT GRAPH MATRIX -->
+        <div class="priority-graph-matrix">
+          <!-- Quadrant 1: Quick Wins (P0) -->
+          <div class="graph-quadrant graph-quadrant--p0">
+            <div class="graph-quadrant__header">
+              <div class="graph-quadrant__title-group">
+                <span class="req-badge req-badge--p0">P0 · CRITICAL</span>
+                <h3>Quick Wins</h3>
+              </div>
+              <span class="mono small accent-green">HIGH IMPACT · LOW EFFORT</span>
+            </div>
+            <ul class="graph-features-list">
+              <li><strong>Visual Student Photo Cards:</strong> Photo + Name + PRN with 1-tap Present/Absent/Exempt buttons</li>
+              <li><strong>Clear Save Confirmation Messages:</strong> Instant save notification toast with timestamp &amp; record count</li>
+              <li><strong>Full-Height Side Menu:</strong> 1-click access to daily priority tools &amp; full-row click hitboxes</li>
+            </ul>
+          </div>
 
-            <!-- P2 Medium -->
-            <tr>
-              <td><span class="req-badge req-badge--p2">P2 · MEDIUM</span></td>
-              <td><strong>User Profile</strong></td>
-              <td><strong>Direct Profile Info Editing</strong><br><span class="mono small">Allow direct editing of contact details without deep navigation</span></td>
-              <td>Fixes fake "edit" labels and broken profile update forms.</td>
-            </tr>
-            <tr>
-              <td><span class="req-badge req-badge--p2">P2 · MEDIUM</span></td>
-              <td><strong>System Polish</strong></td>
-              <td><strong>Notification Bell Real-Time Popover</strong><br><span class="mono small">Replace phantom notification dot with working active message list</span></td>
-              <td>Restores user trust in portal notifications and alerts.</td>
-            </tr>
+          <!-- Quadrant 2: Strategic Core (P1) -->
+          <div class="graph-quadrant graph-quadrant--p1">
+            <div class="graph-quadrant__header">
+              <div class="graph-quadrant__title-group">
+                <span class="req-badge req-badge--p1">P1 · HIGH</span>
+                <h3>Strategic Core</h3>
+              </div>
+              <span class="mono small accent-blue">HIGH IMPACT · HIGH EFFORT</span>
+            </div>
+            <ul class="graph-features-list">
+              <li><strong>Submissions Review Hub:</strong> Prominent "Review Submissions (48/60)" button on cards</li>
+              <li><strong>"Today's Schedule &amp; Tasks" Hub:</strong> Replaces old stats with active day's lecture timeline</li>
+              <li><strong>24-Hour Grace Edit Window:</strong> Self-service attendance corrections without IT tickets</li>
+            </ul>
+          </div>
 
-            <!-- P3 Low / Out of Scope -->
-            <tr>
-              <td><span class="req-badge req-badge--p3" style="background:#FEE2E2; color:#991B1B;">P3 · OUT OF SCOPE</span></td>
-              <td><strong>External Integrations</strong></td>
-              <td><strong>Built-in Video Conferencing &amp; Social Feeds</strong><br><span class="mono small">Custom video calling tools and campus social media feeds</span></td>
-              <td>Deprioritized — faculty already use Zoom/Teams; adds zero core ERP value.</td>
-            </tr>
-          </tbody>
-        </table>
+          <!-- Quadrant 3: Fill-ins & Polish (P2) -->
+          <div class="graph-quadrant graph-quadrant--p2">
+            <div class="graph-quadrant__header">
+              <div class="graph-quadrant__title-group">
+                <span class="req-badge req-badge--p2">P2 · MEDIUM</span>
+                <h3>Fill-ins &amp; Polish</h3>
+              </div>
+              <span class="mono small accent-orange">LOW IMPACT · LOW EFFORT</span>
+            </div>
+            <ul class="graph-features-list">
+              <li><strong>Direct Profile Info Editing:</strong> Allow direct contact detail edits without deep navigation</li>
+              <li><strong>Real-Time Notification Popover:</strong> Fix phantom dot to show working active message list</li>
+            </ul>
+          </div>
+
+          <!-- Quadrant 4: Out of Scope (P3) -->
+          <div class="graph-quadrant graph-quadrant--p3">
+            <div class="graph-quadrant__header">
+              <div class="graph-quadrant__title-group">
+                <span class="req-badge req-badge--p3" style="background:#FEE2E2; color:#991B1B;">P3 · OUT OF SCOPE</span>
+                <h3>Deprioritized / Future</h3>
+              </div>
+              <span class="mono small accent-red">LOW IMPACT · HIGH EFFORT</span>
+            </div>
+            <ul class="graph-features-list">
+              <li><strong>Custom Built-in Video Calling:</strong> Out of scope (faculty already use Zoom/Teams)</li>
+              <li><strong>Campus Social Media Feeds:</strong> Deprioritized (adds zero core ERP value)</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- X-AXIS GRAPH LABEL -->
+        <div class="graph-x-axis mono small">← LOW EFFORT &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; HIGH EFFORT →</div>
       </div>
     </section>
 
